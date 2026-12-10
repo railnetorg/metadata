@@ -21,5 +21,10 @@
     "chainId": 8453,
     "address": "0xc2123f0cfd31956a626bed55a8415d0e48d49ee5",
     "name": "QA Open"
+  },
+  {
+    "chainId": 1,
+    "address": "0x6b2bc4d0614d7744dc5f71b7a2555a9cef2535d9",
+    "name": "Maple USDC Earn"
   }
 ]
