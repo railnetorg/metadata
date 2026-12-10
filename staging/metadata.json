@@ -25,7 +25,6 @@
   {
     "chainId": 1,
     "address": "0x6b2bc4d0614d7744dc5f71b7a2555a9cef2535d9",
-    "name": "Maple USDC Earn",
-    "description": "Staging twin of the production Maple USDC Earn conduit: deposits USDC into Maple's Syrup USDC pool."
+    "name": "Maple USDC Earn"
   }
 ]
