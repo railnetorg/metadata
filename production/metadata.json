@@ -80,5 +80,17 @@
     "address": "0xf82d1c7dc3e34786750750887b45c96002f4493a",
     "name": "CoinShares Institutional Diversified Yield Vault",
     "description": "CoinShares vault behind Institutional Diversified Yield, holding its yield sources: Ondo tokenised Treasury funds and OUSG, Spiko money-market funds, Ethena, Compound and Maple's High Yield Secured Lending pool. Redeems on CoinShares' settlement cycle."
+  },
+  {
+    "chainId": 1,
+    "address": "0x8d87d9654ec63f00c48895d850156baa1f3dac90",
+    "name": "Maple USDC Earn",
+    "description": "Deposits USDC into Maple's Syrup USDC pool, which lends to institutional borrowers against collateral."
+  },
+  {
+    "chainId": 1,
+    "address": "0x3c580f421a3dc32522713b35c83db3549149cdfe",
+    "name": "Maple USDT Earn",
+    "description": "Deposits USDT into Maple's Syrup USDT pool, which lends to institutional borrowers against collateral."
   }
 ]
